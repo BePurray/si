@@ -1,0 +1,17 @@
+{
+    "benja": {
+        "rut": "22.348.608-8",
+        "password": "hola0",
+        "rol": "cliente"
+    },
+    "Pablo": {
+        "rut": "21.635.241-6",
+        "password": "1234",
+        "rol": "cliente"
+    },
+    "$    1": {
+        "rut": "44.444.444-4",
+        "password": "123453",
+        "rol": "cliente"
+    }
+}
